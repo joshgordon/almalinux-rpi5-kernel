@@ -1,4 +1,4 @@
-FROM quay.io/almalinuxorg/almalinux-bootc-rpi:10@sha256:ff68e99a9259879410a7fa6958d0d700cb91b972eda79581382537c4174d903c AS builder
+FROM quay.io/almalinuxorg/almalinux-bootc-rpi:10@sha256:e6a59302c30654e264572888437bf70ff160bbec10222f9e961a2cfeb9cf7972 AS builder
 # bootc rpi image has /root as a file not a dir; use /build as HOME instead
 ENV HOME=/build
 RUN mkdir -p /build && \
